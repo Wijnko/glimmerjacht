@@ -1,0 +1,9 @@
+<!DOCTYPE html><html lang="nl"><head><meta charset="utf-8"><title>Glimmerjacht kaarten</title><meta name="viewport" content="width=device-width,initial-scale=1">
+<style>@page{size:A4;margin:0}*{box-sizing:border-box}body{margin:0;font:600 15px system-ui,sans-serif;color:#17324a;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.uitleg{padding:16px;max-width:60em}@media print{.uitleg{display:none}}
+.k{width:210mm;height:148mm;padding:7mm;break-inside:avoid;border-bottom:1px dashed #aaa}.k:nth-of-type(2n+1){break-after:page;border:0}
+.b{height:100%;border-radius:9mm;background:#22697a;position:relative;display:grid;place-items:center;overflow:hidden}.b>i{position:absolute;color:#ffd23e;font:normal 15mm/1 sans-serif}
+.m{width:122mm;height:122mm;background:#fff;border-radius:5mm}.m svg{width:100%;height:100%;display:block}.n{position:absolute;right:8mm;bottom:5mm;color:#fff;font-size:9mm}</style></head><body>
+<div class="uitleg"><h1>Kaarten printen</h1><p>Print op A4, op 100%, en knip elk vel doormidden. Laat de witte rand om het zwarte vierkant heel: die heeft de camera nodig. Plastificeer liever niet glanzend, want spiegeling stoort.</p><button onclick="print()">Printen</button></div>
+<script src="lib/cv.js"></script><script src="lib/aruco.js"></script><script src="wezens.js"></script><script>
+const d=new AR.Dictionary('ARUCO_MIP_36h12');document.body.insertAdjacentHTML('beforeend',WEZENS.map((_,i)=>`<div class="k"><div class="b"><i style="left:9mm;top:9mm">★</i><i style="left:20mm;bottom:22mm;font-size:9mm">★</i><i style="right:9mm;top:20mm;font-size:11mm">★</i><i style="left:8mm;top:60mm;font-size:7mm">★</i><div class="m">${d.generateSVG(i)}</div><span class="n">${i+1}</span></div></div>`).join(''))</script></body></html>

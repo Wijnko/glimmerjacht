@@ -1,0 +1,21 @@
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}[hidden]{display:none!important}
+html,body{margin:0;height:100%;overflow:hidden;background:#17324a;color:#fff;font:600 20px/1.35 "Baloo 2","Nunito",system-ui,sans-serif;touch-action:manipulation;user-select:none;-webkit-user-select:none}
+#video,#laag,#confetti{position:fixed;inset:0;width:100%;height:100%}#video{object-fit:cover}#laag,#confetti{pointer-events:none}#confetti{z-index:9}
+button{font:inherit;color:#17324a;background:#fff;border:0;border-radius:18px;padding:12px 22px;min-height:52px}button:focus-visible{outline:4px solid #ff7db4}
+.groot{background:#ffd23e;font-size:30px;padding:16px 44px;border-radius:30px;box-shadow:0 7px 0 #c98f00}.groot:active{transform:translateY(5px);box-shadow:0 2px 0 #c98f00}
+.scherm{position:fixed;inset:0;z-index:5;overflow-y:auto;padding:24px;display:flex;flex-direction:column;align-items:center;gap:18px;text-align:center;background:linear-gradient(#17324a,#22697a 60%,#3b9a78)}
+.scherm>:first-child{margin-top:auto}.scherm>:last-child{margin-bottom:auto}h1,h2{margin:0;font-size:clamp(42px,9vw,84px);line-height:1}h2{font-size:clamp(32px,6vw,54px)}p{margin:0;max-width:34em}
+#stoet,#feeststoet{display:flex;flex-wrap:wrap;justify-content:center;gap:4px}#stoet>*,#feeststoet>*{width:min(22vw,150px);height:min(22vw,150px);animation:hop 1.6s infinite ease-in-out}#stoet>:nth-child(2n),#feeststoet>:nth-child(2n){animation-delay:-.8s}
+.plaat svg,.plaat img{width:100%;height:100%;object-fit:contain;display:block}
+#fout{color:#ffe27a}#hud{position:fixed;inset:0;pointer-events:none;z-index:2}#lantaarn{pointer-events:auto;position:absolute;right:16px;top:16px;background:#17324ad9;color:#fff;display:flex;align-items:center;gap:12px;font-size:32px}#lantaarn svg{width:46px}
+#bericht{position:absolute;left:50%;bottom:28px;transform:translateX(-50%);background:#17324ad9;padding:12px 26px;border-radius:26px;font-size:26px;width:max-content;max-width:92vw;text-align:center}#bericht:empty{display:none}
+#wezen{position:fixed;left:0;top:0;z-index:3;transform-origin:50% 88%;touch-action:none}
+.hop{width:100%;height:100%;animation:op .6s cubic-bezier(.3,1.7,.5,1) both}.hop .plaat{width:100%;height:100%;animation:hop 1.1s infinite ease-in-out;transform-origin:50% 100%;filter:drop-shadow(0 8px 8px #0007)}
+#wezen.kietel .plaat{animation:kietel .4s}#wezen.weg{transition:transform .8s cubic-bezier(.5,-.3,.8,.6)}
+.sterren{position:absolute;left:0;right:0;top:-34px;text-align:center;font-size:40px;line-height:1;color:#ffffff70;text-shadow:0 2px 4px #000a;white-space:nowrap}.sterren b{color:#ffd23e}
+@keyframes op{from{transform:translateY(40%) scale(0)}}@keyframes hop{50%{transform:translateY(-7%) scale(.97,1.04)}}@keyframes kietel{20%{transform:rotate(-14deg) scale(1.1,.9)}50%{transform:rotate(13deg) scale(.92,1.12)}80%{transform:rotate(-8deg)}}
+#rooster{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(40vw,170px),1fr));gap:14px;width:min(100%,900px)}#rooster button{background:#ffffff26;color:#fff;padding:12px}#rooster .plaat{height:120px}#rooster .zoek .plaat{filter:brightness(0) opacity(.5)}
+#ouder{position:fixed;z-index:6;left:12px;bottom:12px;background:#0004;color:#fff;font-size:15px;min-height:44px;padding:8px 14px}
+#instel{z-index:7;background:#f4f8f6;color:#17324a;font-size:17px}#instel .groot{font-size:20px}label{display:block;text-align:left;width:min(100%,760px)}textarea,input[type=text]{width:100%;font:inherit;padding:10px;border:2px solid #9bb;border-radius:10px;user-select:text;-webkit-user-select:text}
+#lijst{width:min(100%,760px);display:grid;gap:10px}.rij{display:grid;grid-template-columns:44px 74px minmax(0,1fr) auto;gap:10px;align-items:center;background:#fff;border-radius:14px;padding:10px;text-align:left}.rij .plaat{width:74px;height:74px}.rij input[type=checkbox]{width:32px;height:32px}.rij .velden{display:grid;gap:6px}.rij .knop{display:grid;gap:6px}.rij button,.rij .kies{background:#dcebe6;font:inherit;font-size:15px;padding:10px;min-height:44px;border-radius:10px;width:auto;text-align:center}.kies input{position:absolute;opacity:0;width:1px}
+@media(prefers-reduced-motion:reduce){#stoet>*,#feeststoet>*,.hop .plaat{animation:none}}
